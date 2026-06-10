@@ -1,4 +1,4 @@
-# 
+# Native StarCoder 2 scripts. Featuring api-integration and semantic-search — optimized for maximum performance and efficiency.
 
 
 
